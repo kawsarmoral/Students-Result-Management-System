@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#122443"><title>EduResult Pro | Result Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="login" class="login">
+  <div class="brand"><b class="logo">ER</b><div><strong>EduResult <em>Pro</em></strong><small>STUDENT RESULT MANAGEMENT</small></div></div>
+  <div class="login-grid"><section class="intro"><label>ACADEMIC MANAGEMENT, SIMPLIFIED</label><h1>Every result.<br><i>One clear view.</i></h1><p>A modern workspace for teachers to manage students, exams and results, while students follow their academic progress in a dedicated portal.</p><div class="chips">✓ Student records　 ✓ Marks & GPA　 ✓ Printable marksheets</div></section>
+  <form id="loginForm" class="card"><small class="eyebrow">WELCOME BACK</small><h2>Sign in to continue</h2><p>Choose your portal and enter your account details.</p>
+  <label>Portal</label><div class="roles"><label><input type="radio" name="role" value="teacher" checked> Teacher</label><label><input type="radio" name="role" value="student"> Student</label></div>
+  <label for="username">Username</label><input id="username" required placeholder="Enter username">
+  <label for="password">Password</label><input id="password" type="password" required placeholder="Enter password">
+  <button class="primary wide">Sign in <span>→</span></button><div id="error" class="error"></div>
+  <details><summary>Demo login credentials</summary><p><b>Teacher:</b> teacher / Teacher@2026<br><b>Student:</b> student / Student@2026</p></details>
+  <small class="security">Demo edition · Data is stored in this browser only.</small></form></div>
+  <footer>© 2026 EduResult Pro · Built for learning communities</footer>
+</div>
+<div id="app" class="hidden"><aside><div class="brand"><b class="logo">ER</b><div><strong>EduResult <em>Pro</em></strong><small>ACADEMIC WORKSPACE</small></div></div><div class="who" id="who"></div><nav id="nav"></nav><button id="logout" class="navbtn">↪ Sign out</button></aside>
+<main><header><div><small id="crumb">OVERVIEW</small><h1 id="title">Dashboard</h1></div><div><button id="theme" class="ghost">◐ Theme</button></div></header><div id="content"></div><footer>EduResult Pro · Static GitHub Pages edition</footer></main></div>
+<div id="toast" role="status"></div><div id="modal"></div><script src="app.js"></script>
+</body></html>
