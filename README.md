@@ -6,7 +6,7 @@ EduResult Pro is a responsive browser-based result management website with two p
 
 After publishing with GitHub Pages, open:
 
-`https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/`
+ https://kawsarmoral.github.io/Students-Result-Management-System/
 
 ## Demo login
 
